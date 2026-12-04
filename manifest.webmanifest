@@ -1,0 +1,17 @@
+{
+  "name": "百科迷宮 Encyclabyrinth",
+  "short_name": "百科迷宮",
+  "description": "百科事典の記事ひとつが、迷宮の部屋ひとつ。扉の行き先を当てながら、目的の部屋を目指す。",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#14110f",
+  "theme_color": "#14110f",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
